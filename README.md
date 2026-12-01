@@ -16,6 +16,8 @@
 | P | kviesti policiją (suima svečią šalia tavęs) |
 | R | atstatyti susprogusį kambarį |
 | U | tobulinimai |
+| N | muzika įjungta / išjungta |
+| F | visas ekranas |
 
 ## Golden restoranas
 Parduotuvėje galima atidaryti restoraną (1 aukšte, virš laukiamojo) ir jį gerinti iki 7 žvaigždučių. Kambariai yra nuo 2 aukšto (po 2 aukšte, iki 12). Svečiai ateina iš gatvės, užsisako prie prekystalio, šefai gamina virtuvėje, padavėjas atneša maistą, svečiai pavalgo ir sumoka.
